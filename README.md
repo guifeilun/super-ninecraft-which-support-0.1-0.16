@@ -8,7 +8,18 @@ step further: **one single `ninecraft.exe` runs every build from 0.1 to 0.16.2**
 The engine is never recompiled — the exe maps the build you point it at, resolves
 its symbols and patches the parts that assume a phone, at run time.
 
-![menu](screenshots/0.6.1-menu.png)
+Main menu of a 0.15.10 install. The version string in the bottom-right corner is
+read from the build itself, not from a compiled-in constant — the same exe shows
+`v0.16.2`, `v0.13.2` or anything else you point it at:
+
+![0.15.10 main menu](screenshots/0.15.10-menu.png)
+
+Ingame on the same build:
+
+| | |
+|---|---|
+| ![creative](screenshots/0.15.10-creative.png)<br>*0.15.10, fresh world in creative mode* | ![survival](screenshots/0.15.10-survival.png)<br>*0.15.10, survival — HUD, hotbar, health bar* |
+| ![terrain](screenshots/0.15.10-terrain.png)<br>*0.15.10, generated terrain, river and cliffs* | ![options](screenshots/0.13.2-options.png)<br>*0.13.2, graphics options page* |
 
 ## What this fork adds
 
